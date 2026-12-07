@@ -1,3 +1,10 @@
+# Self-reflection questions
+# 1. Yes, someone looking at the charts for 10 seconds could spot the main takeaway because each one uses a clear chart type with descriptive titles and axis labels.
+#he only small improvement would be making the titles even more specific to the finding (like "South Leads Total Revenue") instead of just describing the axes.
+# 2. Q1: The South drove $605,454.95 in total revenue, which is 28.6% above the regional average of $470,758.98.
+#    Q2: December was the peak month at $199,684.11 in revenue, which is 26.5% above the monthly average of $157,883.43.
+#    Q3: Order sizes are heavily right-skewed, with a mean order of $409.32 compared to a median of $144.99.
+# 3. Switching between Matplotlib and Seaborn syntax was also a bit tricky at first, you have to discover new methods for each.
 import pandas as pd 
 import matplotlib.pyplot as plt
 import seaborn as sns
