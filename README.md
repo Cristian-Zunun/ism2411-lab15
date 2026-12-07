@@ -8,5 +8,10 @@
 From this folder:
 
 ```
+Install pandas
+Install matplotlib
+Install seaborn
+Install clean_sales.csv
 python3 aggregate.py
+Make a new data and charts folder, drag clean_sales.csv into data folder
 ```
