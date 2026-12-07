@@ -17,6 +17,7 @@ plt.ylabel("Total Revenue ($)")
 plt.tight_layout()
 plt.savefig("charts/q1_revenue_by_region.png", dpi=150, bbox_inches="tight")
 plt.show()
+# The South is the top-performing region with $605,454.95 in total revenue.
 # Using sns.barplot() required less code to apply a nice color scheme and automatically styled the bars and axis labels neatly
 
 # Exercise 2
@@ -39,6 +40,7 @@ plt.grid(axis="y", linestyle="--", alpha=0.6)
 plt.tight_layout()
 plt.savefig("charts/q2_monthly_trend.png", dpi=150, bbox_inches="tight")
 plt.show()
+# December is the peak month at $199,684.11.
 
 # Exercise 3
 # The distribution is strongly right-skewed (mean of $409.32 is higher than the
@@ -72,6 +74,7 @@ plt.savefig("charts/q4_custom.png", dpi=150, bbox_inches="tight")
 plt.show()
 # Justification: A horizontal bar chart is best because there are 8 text category names 
 # making horizontal labels much easier to read and compare.
+# Electronics is the top revenue-generating category at $622,376.87, then Furniture at $404,981.45, while Paper brings in the least at $123,157.69
 
 # Exercise 6
 region_summary = df.groupby("region").agg(total_revenue=("revenue", "sum"), order_count=("order_id", "count")).reset_index()
