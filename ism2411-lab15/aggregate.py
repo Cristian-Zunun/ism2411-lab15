@@ -31,3 +31,36 @@ plt.tight_layout()
 plt.savefig("charts/q2_monthly_trend.png", dpi=150, bbox_inches="tight")
 plt.show()
 
+# Exercise 3
+# The distribution is strongly right-skewed (mean of $409.32 is higher than the
+# median of $144.99), meaning a business analyst should use the median to represent a typical order
+# because a few very large orders pull the mean upward.
+mean_order = df["revenue"].mean()
+median_order = df["revenue"].median()
+print(f"Mean order size: ${mean_order:,.2f}")
+print(f"Median order size: ${median_order:,.2f}")
+
+plt.figure(figsize=(9, 5))
+plt.hist(df["revenue"], bins=20, color="#4c72b0", edgecolor="black")
+plt.title("Order Size Distribution (Revenue per Order)")
+plt.xlabel("Order Revenue ($)")
+plt.ylabel("Number of Orders")
+plt.tight_layout()
+plt.savefig("charts/q3_order_distribution.png", dpi=150, bbox_inches="tight")
+plt.show()
+
+# Exercise 4
+# Business Question: Which product categories drive the most total revenue?
+rev_by_cat = (
+    df.groupby("product_category")["revenue"].sum().reset_index().sort_values("revenue", ascending=True)
+)
+plt.figure(figsize=(9, 5))
+plt.barh(rev_by_cat["product_category"], rev_by_cat["revenue"], color="#55a868")
+plt.title("Total Revenue by Product Category")
+plt.xlabel("Total Revenue ($)")
+plt.ylabel("Product Category")
+plt.tight_layout()
+plt.savefig("charts/q4_custom.png", dpi=150, bbox_inches="tight")
+plt.show()
+# Justification: A horizontal bar chart is best because there are 8 text category names 
+# making horizontal labels much easier to read and compare.
